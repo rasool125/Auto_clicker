@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AutoClicker</string>
+    <string name="accessibility_service_description">This service enables automatic clicks on your screen to assist with repetitive tasks. It does not collect personal data and only interacts with the UI as instructed by the user.</string>
+    <string name="title_activity_transparent">TransparentActivity</string>
+</resources>
