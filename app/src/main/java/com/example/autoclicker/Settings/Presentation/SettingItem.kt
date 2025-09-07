@@ -44,7 +44,6 @@ fun SettingItem(
             modifier = Modifier.size(24.dp) // Icon size
         )
 
-        // Text
         Text(
             text = text,
             color =  MaterialTheme.colorScheme.onPrimary,
